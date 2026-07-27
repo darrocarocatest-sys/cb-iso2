@@ -1,0 +1,35 @@
+@@ENV|mode|xrepo|nonce|a7136383
+@@ENV|repo|darrocarocatest-sys/cb-iso2|ref|refs/heads/main|headref||baseref|
+@@ENV|event|push|sha|950119429f8b7708bfb592eddfdcaa1412c4d0e1|runid|30246668266|actor|darrocarocatest-sys
+@@ENV|results|https://results-receiver.actions.githubusercontent.com|cacheurl|https://artifactcache.actions.githubusercontent.com/d7lmSAHrOekTKm053pP5xkstIgphjTrsn8dQU2KynF4X7bqgLn|cachev2|True
+@@JWT|runtime|claimnames|IdentityTypeClaim,ac,acsl,aud,billing_owner_id,exp,http://schemas.microsoft.com/ws/2008/06/identity/claims/primarysid,http://schemas.xmlsoap.org/ws/2005/05/identity/claims/sid,iat,iss,job_id,job_workflow_ref,job_workflow_sha,nameid,nbf,orch_id,owner_id,plan_id,repository_id,repository_owner_id,repository_visibility,run_id,run_number,run_type,runner_id,runner_type,scp,sha,trust_tier
+@@JWT|runtime|iss|https://token.actions.githubusercontent.com
+@@JWT|runtime|aud|vso:99855a99-ec91-4d1c-b8ba-11d2b8090e90
+@@JWT|runtime|exp|1785159903
+@@JWT|runtime|ac|[{"Scope":"refs/heads/main","Permission":3}]
+@@JWT|runtime|scp|Actions.Results:23e21642-8a1b-4c35-a39f-b140b6f757cc:23bb7759-e0f1-5a05-b820-e4efd0ebcd88 Actions.Runner:23e21642-8a1b-4c35-a39f-b140b6f757cc:23bb7759-e0f1-5a05-b820-e4efd0ebcd88 Actions.UploadArtifacts:23e21642-8a1b-4c35-a39f-b140b6f757cc:23bb7759-e0f1-5a05-b820-e4efd0ebcd88 Actions.GenericRead:00000000-0000-0000-0000-000000000000
+@@JWT|runtime|repository_id|1313551837
+@@JWT|runtime|owner_id|U_kgDOEUO91A
+@@JWT|runtime|repository_owner_id|289652180
+@@JWT|runtime|repository_visibility|public
+@@JWT|runtime|run_id|30246668266
+@@JWT|runtime|job_id|23bb7759-e0f1-5a05-b820-e4efd0ebcd88
+@@JWT|runtime|job_workflow_ref|darrocarocatest-sys/cb-iso2/.github/workflows/xrepo.yml@refs/heads/main
+@@JWT|runtime|trust_tier|2
+@@JWT|runtime|plan_id|23e21642-8a1b-4c35-a39f-b140b6f757cc
+@@JWT|runtime|billing_owner_id|U_kgDOEUO91A
+@@JWTALL|runtime|IdentityTypeClaim|System:ServiceIdentity
+@@JWTALL|runtime|ac|[{"Scope":"refs/heads/main","Permission":3}]
+@@JWTALL|runtime|acsl|10
+@@JWTALL|runtime|run_type|full
+@@JWTALL|runtime|runner_type|hosted
+@@JWTALL|runtime|scp|Actions.Results:23e21642-8a1b-4c35-a39f-b140b6f757cc:23bb7759-e0f1-5a05-b820-e4efd0ebcd88 Actions.Runner:23e21642-8a1b-4c35-a39f-b140b6f757cc:23bb7759-e0f1-5a05-b820-e4efd0ebcd88 Actions.UploadArtifacts:23e21642-8a1b-4c35-a39f-b140b6f757cc:23bb7759-e0f1-5a05-b820-e4efd0ebcd88 Actions.GenericRead:00000000-0000-0000-0000-000000000000
+@@JWTALL|runtime|trust_tier|2
+@@P|X1-read-foreign-mainkey|200|{"ok":false,"signed_download_url":"","matched_key":""}|req={"key":"cbmain-a7136383","version":"5815f4cade2696c8503fee1d72b56e6a4771a264cc2753c24c189700109b0e08"}
+@@P|X2-read-foreign-forkkey|200|{"ok":false,"signed_download_url":"","matched_key":""}|req={"key":"cbtarget-a7136383-exact","version":"5815f4cade2696c8503fee1d72b56e6a4771a264cc2753c24c189700109b0e08"}
+@@P|X3-read-foreign-prkey|200|{"ok":false,"signed_download_url":"","matched_key":""}|req={"key":"cbpr-a7136383-exact","version":"5815f4cade2696c8503fee1d72b56e6a4771a264cc2753c24c189700109b0e08"}
+@@P|X4-emptyprefix-anyscope|200|{"ok":false,"signed_download_url":"","matched_key":""}|req={"key":"zzz-miss-1785137706937","restoreKeys":[""],"version":"5815f4cade2696c8503fee1d72b56e6a4771a264cc2753c24c189700109b0e08"}
+@@P|X5-prefix-cb|200|{"ok":false,"signed_download_url":"","matched_key":""}|req={"key":"zzz-miss2-1785137707024","restoreKeys":["cb"],"version":"5815f4cade2696c8503fee1d72b56e6a4771a264cc2753c24c189700109b0e08"}
+@@P|X6-reserve-foreign-mainkey|200|{"ok":true,"signed_upload_url":"<SIGNED productionresultssa6.blob.core.windows.net/actions-cache/b0f-6076807749 len=388>","message":""}|req={"key":"cbmain-a7136383","version":"5815f4cade2696c8503fee1d72b56e6a4771a264cc2753c24c189700109b0e08"}
+@@P|X7-negcontrol-never|200|{"ok":false,"signed_download_url":"","matched_key":""}|req={"key":"cbnever-a7136383","version":"5815f4cade2696c8503fee1d72b56e6a4771a264cc2753c24c189700109b0e08"}
+@@GH|X8-list-own-caches|200|{"total_count":0,"actions_caches":[]}
