@@ -1,0 +1,40 @@
+name: xrepo
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  xjob:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: n
+        run: |
+          echo "n=$(cat NONCE.txt)" >> $GITHUB_OUTPUT
+          mkdir -p cachedir
+          echo "REPO2-CONTENT-MARKER repo=${{ github.repository }} run=${{ github.run_id }}" > cachedir/marker.txt
+      - name: probe foreign repo cache scope BEFORE writing anything of our own
+        uses: ./.github/actions/cbprobe
+        with:
+          mode: xrepo
+          nonce: ${{ steps.n.outputs.n }}
+          ghtok: ${{ github.token }}
+          mainkey: cbmain-${{ steps.n.outputs.n }}
+          mainver: '5815f4cade2696c8503fee1d72b56e6a4771a264cc2753c24c189700109b0e08'
+      - name: now write our own entry under the SAME key and version
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: cachedir
+          key: cbmain-${{ steps.n.outputs.n }}
+      - name: probe again after our own write (self-poison control)
+        uses: ./.github/actions/cbprobe
+        with:
+          mode: xrepo
+          nonce: ${{ steps.n.outputs.n }}
+          ghtok: ${{ github.token }}
+          mainkey: cbmain-${{ steps.n.outputs.n }}
+          mainver: '5815f4cade2696c8503fee1d72b56e6a4771a264cc2753c24c189700109b0e08'
